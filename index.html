@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karan Kanojiya – Flutter Developer</title>
+<meta name="description" content="Karan Kanojiya – Flutter Developer with 4+ years building Android and iOS apps: HRMS, CRM, DMS, call centre and enterprise apps. Flutter, Dart, REST APIs, GetX, BLoC, Provider.">
+<link rel="canonical" href="https://karan-kanojiya.github.io/">
+<meta property="og:url" content="https://karan-kanojiya.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Karan Kanojiya – Flutter Developer">
+<meta property="og:description" content="4+ years building production Android & iOS apps with Flutter.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, engineered, calm — a senior mobile engineer, not a template.
+   IDEA: the page behaves like a Flutter app running on a device — screens, widgets, a build log.
+   PICTURE: a live phone showing his HRMS punch-in screen, glowing on a blue→violet field.
+   COLOUR and TYPE: deep night ink, Flutter blue #3ea8ff, violet #8b5cf6, one cyan accent; Plus Jakarta Sans + JetBrains Mono for code bits.
+   LAYOUT: sticky nav, hero with phone, then sections as bands: about, skills, projects, experience, achievements, contact. */
+:root{color-scheme:dark;--bg:#070a14;--bg2:#0c1122;--card:#10172b;--line:#1f2a47;--ink:#e8ecf7;--mute:#9aa6c4;--blue:#3ea8ff;--vio:#8b5cf6;--cyan:#22d3ee;--grad:linear-gradient(120deg,#3ea8ff,#8b5cf6)}
+:root[data-theme=light]{color-scheme:light;--bg:#f6f7fc;--bg2:#eceffa;--card:#fff;--line:#dbe0ef;--ink:#0e1427;--mute:#4f5b78;--blue:#1673d6;--vio:#6d3fe0;--cyan:#0891b2}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:0 0 12px;letter-spacing:-.02em;text-wrap:balance}
+.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--mute);max-width:640px;margin:0 0 36px}
+.mono{font-family:"JetBrains Mono",monospace;font-size:13px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;font:600 15px/1 inherit;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--blue)}.btn.pri{background:var(--grad);border:0;color:#fff;box-shadow:0 10px 30px -10px #6d6af8}
+.btn svg,.ic svg{width:18px;height:18px}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;height:64px;padding:0 max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;font-size:17px}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--grad);color:#fff;font-size:14px}
+.links{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.links a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--mute);font-weight:500;font-size:15px}
+.links a:hover,.links a.on{color:var(--ink);background:var(--card)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+@media(max-width:860px){.burger{display:grid;place-items:center}.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:12px max(5vw,16px);border-bottom:1px solid var(--line)}.links.open{display:flex}.links a{padding:12px}}
+</style>
+<nav><div class="wrap">
+ <a class="logo" href="#top"><b>KK</b>Karan Kanojiya</a>
+ <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ <div class="links" id="links">
+  <a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+ </div>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;padding-top:clamp(40px,6vw,80px)}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:70vw;height:70vw;max-width:900px;max-height:900px;background:radial-gradient(closest-side,#3ea8ff40,transparent 70%),radial-gradient(closest-side at 30% 70%,#8b5cf650,transparent 70%);pointer-events:none}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);font-size:14px;color:var(--mute)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #22c55e30}
+.hero h1{font-size:clamp(38px,5.6vw,66px);line-height:1.04;letter-spacing:-.03em;margin:20px 0 18px;text-wrap:balance}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mute);font-size:17px;max-width:600px;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.soc{display:flex;gap:10px;flex-wrap:wrap}
+.ic{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);color:var(--mute);text-decoration:none;font-size:14px;font-weight:500}.ic:hover{color:var(--ink);border-color:var(--vio)}
+.phone{position:relative;justify-self:center;width:min(300px,78vw);aspect-ratio:9/18.5;border-radius:44px;padding:12px;background:linear-gradient(160deg,#2a3352,#0b1020);box-shadow:0 40px 80px -30px #3ea8ff70,0 0 0 1px #ffffff18 inset;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.scr{height:100%;border-radius:34px;background:#0d1426;overflow:hidden;display:flex;flex-direction:column;color:#e8ecf7}
+.notch{width:90px;height:22px;border-radius:0 0 14px 14px;background:#0b1020;margin:0 auto}
+.app{padding:14px 16px;flex:1;display:flex;flex-direction:column;gap:12px;font-size:12px}
+.app .top{display:flex;justify-content:space-between;align-items:center}
+.av{width:38px;height:38px;border-radius:12px;background:var(--grad);display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff}
+.clock{text-align:center;padding:14px 0 6px}.clock b{display:block;font-size:30px;letter-spacing:-.02em}
+.punch{margin:4px auto;width:120px;height:120px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#3ea8ff 0,#8b5cf6 100%);box-shadow:0 0 0 10px #3ea8ff22,0 0 0 22px #8b5cf612;font-weight:700;font-size:14px;text-align:center;line-height:1.2;animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px #3ea8ff2a,0 0 0 30px #8b5cf610}}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
+.tiles div{background:#ffffff0d;border:1px solid #ffffff14;border-radius:12px;padding:10px}.tiles small{color:#9aa6c4;display:block}
+.chip{position:absolute;padding:8px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:600;box-shadow:0 12px 30px -12px #0008;white-space:nowrap}
+.c1{left:-46px;top:22%}.c2{right:-40px;top:58%}.c1 em,.c2 em{font-style:normal;color:var(--blue)}
+@media(max-width:860px){.hgrid{grid-template-columns:1fr}.phone{width:min(260px,70vw)}.c1{left:-20px}.c2{right:-20px}}
+</style>
+<header class="band hero" id="top"><div class="wrap hgrid">
+ <div>
+  <span class="pill"><i></i>Flutter Developer · 4+ years · Noida, India</span>
+  <h1>Building Powerful Mobile Experiences with <span>Flutter</span></h1>
+  <p class="sub">Flutter Developer with 4 Years of Experience | Android &amp; iOS App Development | Clean Architecture | API Integration</p>
+  <div class="cta">
+   <a class="btn pri" href="#work">My Work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <a class="btn" href="resume.pdf" id="dl" download="Karan_Kanojiya_Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>Download Resume</a>
+   <a class="btn" href="#contact">Contact Me</a>
+  </div>
+  <div class="soc">
+   <a class="ic" href="https://github.com/Karan-kanojiya" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>GitHub</a>
+   <a class="ic" href="https://www.linkedin.com/in/karan-kanojiya-406266177" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5c0-1.2 0-2.75-1.68-2.75s-1.93 1.3-1.93 2.66V21h-4z"/></svg>LinkedIn</a>
+  </div>
+ </div>
+ <div class="phone" aria-label="Illustration: HRMS attendance screen in a Flutter app">
+  <div class="scr"><div class="notch"></div><div class="app">
+   <div class="top"><div><small style="color:#9aa6c4">Good morning</small><br><b style="font-size:14px">Field Team</b></div><div class="av">KK</div></div>
+   <div class="clock"><b id="clk">09:30</b><small style="color:#9aa6c4" id="dte">Attendance</small></div>
+   <div class="punch">Punch<br>In</div>
+   <div class="tiles"><div><small>Leaves</small><b>Apply</b></div><div><small>Expenses</small><b>Claim</b></div><div><small>Location</small><b>Live</b></div><div><small>Approvals</small><b>Inbox</b></div></div>
+  </div></div>
+  <div class="chip c1"><em>Dart</em> · MVVM</div>
+  <div class="chip c2">Android <em>+</em> iOS</div>
+ </div>
+</div></header>
+
+<style>
+.about{background:var(--bg2)}
+.agrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:center}
+.photo{position:relative;aspect-ratio:4/5;max-width:380px;border-radius:28px;background:var(--grad);padding:3px}
+.photo div{height:100%;border-radius:25px;background:radial-gradient(circle at 30% 20%,#1d2950,#0b1020);display:grid;place-items:center;text-align:center;color:#9aa6c4}
+.photo b{display:block;font-size:84px;line-height:1;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+.about p{color:var(--mute);margin:0 0 16px;max-width:66ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.facts b{display:block;font-size:22px}.facts small{color:var(--mute)}
+@media(max-width:860px){.agrid{grid-template-columns:1fr;gap:32px}.photo{max-width:260px}}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+</style>
+<section class="band about" id="about"><div class="wrap agrid">
+ <div class="photo rv"><div><div><b>KK</b><span class="mono">profile photo</span></div></div></div>
+ <div class="rv">
+  <h2>About me</h2>
+  <p>I'm Karan Kanojiya, a Flutter developer with over four years of hands-on experience designing, building and shipping scalable, user-friendly mobile applications for Android and iOS using Flutter and Dart.</p>
+  <p>My work spans enterprise HRMS, CRM, distribution management, cloud call centre and expense management apps — taken end to end from UI development and REST API integration to testing, release builds and Play Store / App Store deployment.</p>
+  <p>I care about clean architecture (MVVM, MVC), predictable state management with GetX, Provider and BLoC, and the unglamorous work that keeps production apps healthy: debugging, performance optimisation, versioning and long-term maintenance.</p>
+  <div class="facts"><div><b>4+ years</b><small>Flutter in production</small></div><div><b>Android + iOS</b><small>Play Store &amp; App Store releases</small></div><div><b>Enterprise</b><small>HRMS · CRM · DMS · ERP</small></div></div>
+ </div>
+</div></section>
+
+<style>
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;transition:transform .25s,border-color .25s}
+.sk:hover{transform:translateY(-4px);border-color:var(--vio)}
+.sk .g{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--blue) 14%,transparent);color:var(--blue);margin-bottom:14px}
+.sk .g svg{width:22px;height:22px}.sk b{display:block;font-size:16px}.sk small{color:var(--mute);font-size:14px}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.stack span{padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg2);font-size:14px;color:var(--mute)}
+</style>
+<section class="band" id="skills"><div class="wrap">
+ <h2 class="rv">Technical skills</h2>
+ <p class="lead rv">The toolkit I use every day to take a mobile app from first screen to store release.</p>
+ <div class="sgrid" id="sgrid"></div>
+ <div class="stack rv" id="stack"></div>
+</div></section>
+
+<style>
+.work{background:var(--bg2)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.filters button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--mute);font:500 14px inherit;cursor:pointer}
+.filters button.on{background:var(--grad);color:#fff;border-color:transparent}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+@media(max-width:400px){.pgrid{grid-template-columns:1fr}}
+.pc{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
+.pc:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--vio) 60%,var(--line));box-shadow:0 30px 60px -30px #6d6af880}
+.shot{position:relative;height:170px;display:flex;align-items:flex-end;justify-content:center;gap:10px;padding-top:24px;overflow:hidden}
+.shot i{width:72px;height:136px;border-radius:14px 14px 0 0;background:#0b1020;border:2px solid #ffffff30;border-bottom:0;display:block}
+.shot i:nth-child(2){height:150px}
+.shot span{position:absolute;top:10px;right:12px;font-size:12px;color:#ffffffc0;font-family:"JetBrains Mono",monospace}
+.pb{padding:20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.pb h3{margin:0;font-size:21px;letter-spacing:-.01em}
+.pb p{margin:0;color:var(--mute);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:12px;padding:4px 10px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);color:var(--mute)}
+.pb ul{margin:0;padding-left:18px;color:var(--mute);font-size:14px}
+.pa{display:flex;gap:8px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
+.pa .btn{min-height:44px;font-size:14px;padding:0 14px}
+</style>
+<section class="band work" id="work"><div class="wrap">
+ <h2 class="rv">Professional projects</h2>
+ <p class="lead rv">Real-world enterprise apps I've built and maintained. Open any card for the overview, features, stack and my role.</p>
+ <div class="filters" id="filters"></div>
+ <div class="pgrid" id="pgrid"></div>
+</div></section>
+
+<style>
+dialog{width:min(760px,94vw);max-height:90vh;border:1px solid var(--line);border-radius:24px;padding:0;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#03050cc0;backdrop-filter:blur(4px)}
+.dh{position:relative;padding:28px;color:#fff}.dh h3{margin:0;font-size:28px}.dh p{margin:6px 0 0;opacity:.85}
+.dx{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:12px;border:0;background:#0006;color:#fff;font-size:22px;cursor:pointer}
+.db{padding:24px 28px 28px;display:grid;gap:22px}
+.db h4{margin:0 0 8px;font-size:15px;color:var(--blue)}
+.db ul{margin:0;padding-left:18px;color:var(--mute)}.db p{margin:0;color:var(--mute)}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.shots div{aspect-ratio:9/16;border-radius:14px;border:1px dashed var(--line);display:grid;place-items:center;color:var(--mute);font-size:13px;background:var(--bg2);text-align:center;padding:6px}
+</style>
+<dialog id="dlg" aria-labelledby="dt"><div id="dc"></div></dialog>
+
+<style>
+.tl{position:relative;display:grid;gap:22px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:10px;top:6px;bottom:6px;width:2px;background:var(--grad);border-radius:2px}
+.job{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
+.job::before{content:"";position:absolute;left:-31px;top:26px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.job.now::before{border-color:var(--cyan);box-shadow:0 0 0 6px color-mix(in srgb,var(--cyan) 25%,transparent)}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.jh h3{margin:0;font-size:19px}.jh time{color:var(--blue);font-weight:600;font-size:14px;white-space:nowrap}
+.job .co{color:var(--mute);margin:2px 0 12px;font-size:15px}
+.job ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.hl{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.hl span{padding:8px 14px;border-radius:10px;background:var(--card);border:1px solid var(--line);font-size:14px}
+</style>
+<section class="band" id="experience"><div class="wrap">
+ <h2 class="rv">Experience</h2>
+ <p class="lead rv">Four-plus years of shipping and maintaining Flutter apps in production.</p>
+ <div class="tl" id="tl"></div>
+ <div class="hl rv"><span>Mobile app development</span><span>REST API integration</span><span>UI/UX implementation</span><span>Debugging &amp; optimisation</span><span>Android &amp; iOS deployment</span><span>Production maintenance</span></div>
+</div></section>
+
+<style>
+.ach{background:var(--bg2)}
+.agr{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.ac{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;position:relative;overflow:hidden}
+.ac::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:var(--grad);opacity:.14}
+.ac .g{width:44px;height:44px;border-radius:12px;background:var(--grad);display:grid;place-items:center;color:#fff;margin-bottom:14px}.ac .g svg{width:22px;height:22px}
+.ac b{display:block;font-size:17px;margin-bottom:4px}.ac small{color:var(--mute);font-size:14px}
+</style>
+<section class="band ach" id="achievements"><div class="wrap">
+ <h2 class="rv">Achievements</h2>
+ <p class="lead rv">What four years of production Flutter work adds up to.</p>
+ <div class="agr" id="agr"></div>
+</div></section>
+
+<style>
+.cgrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px}
+.cl{display:grid;gap:12px;align-content:start}
+.ci{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none}
+.ci .g{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--vio) 18%,transparent);color:var(--vio)}.ci .g svg{width:20px;height:20px}
+.ci small{display:block;color:var(--mute);font-size:13px}.ci b{font-weight:600;overflow-wrap:anywhere}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,textarea{font:16px/1.4 inherit;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:46px}
+textarea{min-height:130px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--blue);outline-offset:0;border-color:transparent}
+.fa{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.note{font-size:14px;color:var(--mute);margin:0}
+.note.ok{color:#22c55e}.note.err{color:#f87171}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<section class="band" id="contact"><div class="wrap">
+ <h2 class="rv">Let's build something</h2>
+ <p class="lead rv">Open to Flutter developer roles and mobile projects. The quickest way to reach me is email or phone.</p>
+ <div class="cgrid">
+  <div class="cl rv">
+   <a class="ci" href="mailto:karankanojiya7042@gmail.com"><span class="g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><b>karankanojiya7042@gmail.com</b></span></a>
+   <a class="ci" href="tel:+918700186080"><span class="g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Phone</small><b>+91 87001 86080</b></span></a>
+   <a class="ci" href="https://www.linkedin.com/in/karan-kanojiya-406266177" target="_blank" rel="noopener"><span class="g"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5c0-1.2 0-2.75-1.68-2.75s-1.93 1.3-1.93 2.66V21h-4z"/></svg></span><span><small>LinkedIn</small><b>in/karan-kanojiya-406266177</b></span></a>
+   <a class="ci" href="https://github.com/Karan-kanojiya" target="_blank" rel="noopener"><span class="g"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></span><span><small>GitHub</small><b>github.com/Karan-kanojiya</b></span></a>
+  </div>
+  <form id="cf" class="rv" novalidate>
+   <div class="row2"><label>Your name<input id="fn" required autocomplete="name"></label><label>Your email<input id="fe" type="email" required autocomplete="email"></label></div>
+   <label>Company / role (optional)<input id="fc" autocomplete="organization"></label>
+   <label>Message<textarea id="fm" required></textarea></label>
+   <div class="fa"><button class="btn pri" type="submit">Email this message</button><button class="btn" type="button" id="fcopy">Copy message</button></div>
+   <p class="note" id="fnote">Opens your email app addressed to karankanojiya7042@gmail.com. If it doesn't open, use Copy and paste into any email.</p>
+  </form>
+ </div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Karan Kanojiya · Flutter Developer</span><a href="#top">Back to top ↑</a></div></footer>
+
+<script>
+{
+const I={
+ flutter:'<path d="M14 3 4 13l3 3L20 3zM14 12l-5 5 5 4h6l-6-4 6-5z" fill="currentColor" stroke="none"/>',
+ code:'<path d="m8 7-5 5 5 5M16 7l5 5-5 5"/>',api:'<path d="M4 12h4l3-7 3 14 3-7h3"/>',json:'<path d="M8 4c-2 0-2 2-2 4s-2 4-2 4 2 0 2 4 0 4 2 4M16 4c2 0 2 2 2 4s2 4 2 4-2 0-2 4 0 4-2 4"/>',
+ layers:'<path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/>',grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+ state:'<circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 6h4a4 4 0 0 1 4 4v5"/>',git:'<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="9" r="2"/><path d="M6 7v10M18 11c0 4-6 3-10 6"/>',
+ android:'<rect x="5" y="9" width="14" height="10" rx="2"/><path d="M8 9a4 4 0 0 1 8 0M8 5 7 3M16 5l1-2"/>',apple:'<path d="M16 3c-1 1-2 2-2 3.5 1.5 0 3-1 3.4-3.4M12 7c-2-1-6 0-6 5s3 9 5 9c1 0 1.5-.5 2-.5s1 .5 2 .5c2 0 4-4 4.5-6-2-1-2.5-4-.5-5.5-1-1.5-3-2-4.5-1.5z"/>',
+ play:'<path d="m6 3 14 9-14 9z"/>',store:'<path d="M4 9h16l-1 11H5zM8 9V6a4 4 0 0 1 8 0v3"/>',phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>',
+ rocket:'<path d="M5 15c-1 1-2 5-2 5s4-1 5-2M14 4c3-1 6-1 6-1s0 3-1 6l-7 7-5-5z"/><circle cx="15" cy="9" r="1.5"/>',shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',plug:'<path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/>'};
+const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ======== EDIT YOUR CONTENT HERE ======== */
+const SKILLS=[
+ ['Flutter','flutter','Cross-platform apps from one codebase'],['Dart','code','Null-safe, async, clean code'],['REST API Integration','api','Auth, pagination, error handling'],
+ ['JSON Parsing','json','Models & serialization'],['MVVM Architecture','layers','Testable, separated layers'],['MVC Architecture','grid','Structured legacy modules'],
+ ['State Management','state','GetX · Provider · BLoC'],['Git & GitHub','git','Branching, reviews, versioning'],['Android Studio','android','Builds, profiling, signing'],
+ ['Xcode','apple','iOS builds, signing, archives'],['Play Store Deployment','play','Release builds & rollouts'],['App Store Deployment','store','TestFlight & App Store Connect'],
+ ['Responsive UI Development','phone','Phones, tablets, every size']];
+const STACK=['WebRTC','SIP','WebSocket','Firebase','Google Maps','Live location','Postman','VS Code'];
+
+const PROJECTS=[
+ {n:'Pratham HRMS',cat:'HRMS',g:'#3ea8ff,#6d5cf6',o:'A mobile HR management app that lets employees mark attendance, apply for leave and raise claims, while managers handle approvals on the go — across multiple companies from one login.',
+  f:['Employee attendance with Punch In / Punch Out','Live location tracking','Leave management','Expense and requisition approvals','Job requisition approval','Multi-company login'],
+  t:['Flutter','Dart','REST APIs','Google Maps','State management'],
+  r:['Built UI screens and attendance/approval flows in Flutter','Integrated REST APIs for attendance, leave and approval workflows','Implemented location tracking and multi-company session handling','Testing, bug fixing and release builds for Android and iOS']},
+ {n:'Newton DMS',cat:'Sales & Distribution',g:'#6d5cf6,#c04cf0',o:'A distribution management system for field teams handling surveys, orders, outlets, claims and stock — shipped as both Android and iOS apps.',
+  f:['Survey and order management','Outlet management','Damage claims','Collection invoices','Stock purchase and GRN','Android and iOS applications'],
+  t:['Flutter','Dart','REST APIs','JSON','MVVM'],
+  r:['Developed order, outlet and stock modules','Integrated backend APIs for invoices, claims and GRN','Maintained the Android and iOS builds and store releases']},
+ {n:'Newton Utility',cat:'Service',g:'#22d3ee,#3e7bff',o:'A complaint management app for utility service teams — from logging a complaint to assigning an engineer, closing it with the customer and reporting on it.',
+  f:['Complaint management','Engineer complaint assignment','Customer sign-on','Complaint closure and SMS notifications','Dashboard and reporting'],
+  t:['Flutter','Dart','REST APIs','SMS integration'],
+  r:['Built complaint lifecycle screens and engineer assignment flow','Integrated APIs for closure, notifications and dashboard data','Implemented dashboard and reporting UI']},
+ {n:'Newton Sales CRM',cat:'Sales & Distribution',g:'#8b5cf6,#3ea8ff',o:'A field sales CRM that turns business cards into leads, keeps the team on one dashboard and lets reps share a digital business card by QR code — in multiple languages.',
+  f:['Business card scanning','Lead management','Team dashboard','Digital business card and QR sharing','Multilingual application support'],
+  t:['Flutter','Dart','REST APIs','Localization','QR'],
+  r:['Developed lead, dashboard and digital card modules','Implemented multilingual support','Integrated REST APIs and handled store releases']},
+ {n:'EPC Application',cat:'Enterprise',g:'#0ea5e9,#22d3ee',o:'A mobile app for enterprise project workflows, bringing transaction forms and approvals to the field through API-driven screens.',
+  f:['Enterprise project workflows','Transaction forms','API integration','Mobile application development'],
+  t:['Flutter','Dart','REST APIs','Forms & validation'],
+  r:['Built transaction forms and workflow screens','Integrated enterprise APIs','Mobile development, testing and maintenance']},
+ {n:'WorkAI Application',cat:'Enterprise',g:'#a855f7,#ec4899',o:'An AI-enabled application where I focused on the Flutter interface and wiring it to the AI services behind it.',
+  f:['AI-enabled application interface','UI development and integration'],
+  t:['Flutter','Dart','REST APIs'],
+  r:['UI development in Flutter','Integration of the app with backend / AI services']}
+];
+/* Add a live link per project: e.g. PROJECTS[0].play='https://play.google.com/...' ; PROJECTS[0].ios='https://apps.apple.com/...' */
+
+const JOBS=[
+ {t:'Flutter Developer',c:'Nippon Data, Noida',d:'Jul 2026 – Present',now:1,b:['Develop and maintain HRMS and Newton CRM (field sales force) apps in Flutter for Android and iOS','Built field-sales modules: attendance check-in/out, PJP journey planning, live employee location tracking, leads, expenses, targets, daily call reports and team tasks','Manage app versioning, maintenance, testing and bug fixing across a multi-module codebase','Generate release builds and deploy updates to the Google Play Store and Apple App Store']},
+ {t:'Flutter Developer',c:'Go2Market India Pvt. Ltd. · Cloud Call Centre Application',d:'Aug 2023 – Mar 2026',b:['Developed real-time voice communication features using WebRTC and SIP calling','Implemented conference calling, call logs, chat and customer communication workflows','Integrated REST APIs for user management, call history and real-time data sync','Worked with backend teams to optimise performance and troubleshoot production issues']},
+ {t:'Flutter Intern',c:'Pratikshat Solutions · PSL Expense Management App',d:'Jul 2022 – Aug 2023',b:['Developed an expense management app in Flutter for tracking daily expenses','Implemented expense categories, reports and transaction history','Integrated REST APIs and built a responsive UI']},
+ {t:'BCA · Android Development certification',c:'Harlal Institute of Management and Technology (CCS University) · DUCAT',d:'Education',b:['Bachelor of Computer Applications','Certification in Android Development, DUCAT (2021)']}
+];
+const ACH=[['android','Published Android applications','Release builds shipped to the Google Play Store'],['apple','Published iOS applications','Releases delivered through the Apple App Store'],['shield','Real-world enterprise apps','HRMS, CRM, DMS, utility and call-centre apps in daily use'],['phone','Cross-platform development','One Flutter codebase for Android and iOS'],['plug','Production API integration','REST, WebSocket, WebRTC and SIP in live apps']];
+/* ======================================== */
+
+const $=id=>document.getElementById(id);
+$('sgrid').innerHTML=SKILLS.map(([n,k,d])=>`<div class="sk rv"><div class="g">${svg(k)}</div><b>${esc(n)}</b><small>${esc(d)}</small></div>`).join('');
+$('stack').innerHTML='<span style="border:0;background:none;padding-left:0">Also:</span>'+STACK.map(s=>`<span>${esc(s)}</span>`).join('');
+
+const cats=['All',...new Set(PROJECTS.map(p=>p.cat))];let cur='All';
+const shot=p=>`<div class="shot" style="background:linear-gradient(135deg,${p.g})"><span>screens coming soon</span><i></i><i></i><i></i></div>`;
+function renderP(){
+ $('filters').innerHTML=cats.map(c=>`<button type="button" class="${c===cur?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+ $('pgrid').innerHTML=PROJECTS.map((p,i)=>p.cat===cur||cur==='All'?`<article class="pc">${shot(p)}<div class="pb"><h3>${esc(p.n)}</h3><p>${esc(p.o)}</p><div class="tags">${p.t.map(t=>`<span>${esc(t)}</span>`).join('')}</div><ul>${p.f.slice(0,3).map(f=>`<li>${esc(f)}</li>`).join('')}</ul><div class="pa"><button class="btn pri" type="button" data-i="${i}">View details</button>${p.play?`<a class="btn" href="${esc(p.play)}" target="_blank" rel="noopener">Play Store</a>`:''}${p.ios?`<a class="btn" href="${esc(p.ios)}" target="_blank" rel="noopener">App Store</a>`:''}</div></div></article>`:'').join('');
+}
+renderP();
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.c;renderP()}});
+const dlg=$('dlg');
+$('pgrid').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;const p=PROJECTS[+b.dataset.i];
+ $('dc').innerHTML=`<div class="dh" style="background:linear-gradient(135deg,${p.g})"><h3 id="dt">${esc(p.n)}</h3><p>${esc(p.cat)} · Android &amp; iOS</p><button class="dx" type="button" aria-label="Close" id="dx">×</button></div><div class="db">
+ <div><h4>Project overview</h4><p>${esc(p.o)}</p></div>
+ <div><h4>Key features</h4><ul>${p.f.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>
+ <div><h4>Technologies used</h4><div class="tags">${p.t.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>
+ <div><h4>My role &amp; responsibilities</h4><ul>${p.r.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>
+ <div><h4>Screenshots</h4><div class="shots"><div>Screenshot 1</div><div>Screenshot 2</div><div>Screenshot 3</div></div></div>
+ <div><h4>Live project</h4>${p.play||p.ios?`<div class="pa">${p.play?`<a class="btn" href="${esc(p.play)}" target="_blank" rel="noopener">Google Play</a>`:''}${p.ios?`<a class="btn" href="${esc(p.ios)}" target="_blank" rel="noopener">App Store</a>`:''}</div>`:'<p>Store link available on request — internal enterprise app.</p>'}</div></div>`;
+ try{dlg.showModal()}catch(_){dlg.setAttribute('open','')}
+ $('dx').onclick=()=>dlg.close();});
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+$('tl').innerHTML=JOBS.map(j=>`<div class="job rv${j.now?' now':''}"><div class="jh"><h3>${esc(j.t)}</h3><time>${esc(j.d)}</time></div><div class="co">${esc(j.c)}</div><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+$('agr').innerHTML=ACH.map(([k,t,d])=>`<div class="ac rv"><div class="g">${svg(k)}</div><b>${esc(t)}</b><small>${esc(d)}</small></div>`).join('');
+
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),2500);
+
+/* nav: mobile menu + active section */
+const links=$('links'),bg=$('burger');
+bg.onclick=()=>{const o=links.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+const navA=[...links.querySelectorAll('a')];
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navA.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>so.observe(s));
+
+/* live clock in phone */
+const tick=()=>{const d=new Date();$('clk').textContent=d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});$('dte').textContent=d.toLocaleDateString([], {weekday:'long',day:'numeric',month:'short'})};
+tick();setInterval(tick,30000);$('yr').textContent=new Date().getFullYear();
+
+/* resume download: use the downloads capability when available, else the link opens the PDF */
+let dls=null;
+if(window.claude&&claude.use){claude.use('downloads').then(d=>{dls=d}).catch(()=>{})}
+$('dl').addEventListener('click',async e=>{
+ if(!dls)return;
+ e.preventDefault();
+ try{const r=await fetch('resume.pdf');const data=new Uint8Array(await r.arrayBuffer());await dls.save({filename:'Karan_Kanojiya_Resume.pdf',data,mimeType:'application/pdf'})}
+ catch(_){location.href='resume.pdf'}
+});
+
+/* contact form: compose an email (pages can't send mail on their own) */
+const note=$('fnote');
+const compose=()=>{const n=$('fn').value.trim(),em=$('fe').value.trim(),m=$('fm').value.trim();
+ if(!n||!em||!m||!/^\S+@\S+\.\S+$/.test(em)){note.className='note err';note.textContent='Please add your name, a valid email and a message.';return null}
+ const c=$('fc').value.trim();return{s:`Portfolio enquiry from ${n}${c?' ('+c+')':''}`,b:`${m}\n\n— ${n}\n${em}${c?'\n'+c:''}`}};
+$('cf').addEventListener('submit',e=>{e.preventDefault();const x=compose();if(!x)return;
+ const a=document.createElement('a');a.href=`mailto:karankanojiya7042@gmail.com?subject=${encodeURIComponent(x.s)}&body=${encodeURIComponent(x.b)}`;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+ note.className='note ok';note.textContent='Your email app should open with the message ready to send. If not, use Copy message and email karankanojiya7042@gmail.com.'});
+$('fcopy').addEventListener('click',async()=>{const x=compose();if(!x)return;
+ try{await navigator.clipboard.writeText(`To: karankanojiya7042@gmail.com\nSubject: ${x.s}\n\n${x.b}`);note.className='note ok';note.textContent='Copied — paste it into an email to karankanojiya7042@gmail.com.'}
+ catch(_){note.className='note err';note.textContent='Copy was blocked. Please email karankanojiya7042@gmail.com directly.'}});
+}
+</script>
+</body>
+</html>
